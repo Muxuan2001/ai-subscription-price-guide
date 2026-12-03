@@ -59,7 +59,7 @@ Many international and Chinese developers get blocked by Stripe/Apple/Google reg
 
 1. **Direct Local Settlement via Verified Catalog Stores**: Compare live prices and warranty clauses first on [compare.mengzeshop.com](https://compare.mengzeshop.com/) or browse the bilingual store hub at [mengzeshop.com](https://mengzeshop.com/), then order directly through either verified storefront:
    - **Mengze AI (Liandong / 749 active SKUs)**: [https://wzyp.cn/shop/mengze](https://wzyp.cn/shop/mengze)
-   - **Muse Pirate Crew (16688 Store `S528762` / 553 active SKUs)**: [https://www.16688.store/shop/MENGZE](https://www.16688.store/shop/MENGZE)
+   - **Muse Pirate Crew (16688 Store `S528762` / 553 active SKUs)**: [https://www.16688.com.cn/shop/MENGZE](https://www.16688.com.cn/shop/MENGZE)
 2. **Pay-As-You-Go API Relay Credits**: If you only need API access without monthly subscription lock-in, LoveAPI credit vouchers (`$10` / `$50` / `$100` at ¥10 / ¥50 / ¥100) let you top up on demand.
 3. **USDT / Cross-Border Crypto Checkout (Roadmap)**: While Stripe/xAI are gradually rolling out USDC in select regions, cross-border USDT (TRC-20 / ERC-20 / Arbitrum) checkout is currently on our global buyer roadmap so overseas users without mainland payment apps or US credit cards will be able to settle directly. Follow updates via our [Help & Buying Guides (`help.mengzeshop.com`)](https://help.mengzeshop.com/), X (`@Hesiyu2001`), or Telegram (`@mengzeAi`).
 
