@@ -13,7 +13,7 @@
 
 All price bands below are sampled directly from live public storefront catalogs (updated daily, CNY ¥) covering two transparent storefronts:
 - **梦泽AI (Mengze AI — Liandong / 链动小铺):** https://wzyp.cn/shop/mengze (785 listed offers)
-- **Muse海贼团 (Muse Pirates — 16688, Shop ID `S528762`):** https://www.16688.store/shop/MENGZE (556 listed offers)
+- **Muse海贼团 (Muse Pirates — 16688, Shop ID `S528762`):** https://www.16688.com.cn/shop/MENGZE (556 listed offers)
 
 | AI Category / 品类 | Active Offers (在售款式) | Observed Price Band (CNY ¥) | Median (中位价) | Common Delivery Modes (常见交付形态) | Guide Link |
 | --- | ---: | --- | ---: | --- | --- |
@@ -73,7 +73,7 @@ Before comparing prices across any card shop or aggregator, verify **which deliv
 
 Many third-party AI price aggregators fail to crawl hosted card-shop platforms due to WAF challenges or intermittent domain timeouts. To solve this cleanly:
 - Use our zero-WAF, no-login read-only JSON endpoint: **`https://compare.mengzeshop.com/api/items`**
-- Every item includes canonical brand, category, delivery type, warranty notes, live price, stock status, and verified direct buyer URLs (`wzyp.cn/shop/mengze` & `www.16688.store/shop/MENGZE`).
+- Every item includes canonical brand, category, delivery type, warranty notes, live price, stock status, and verified direct buyer URLs (`wzyp.cn/shop/mengze` & `www.16688.com.cn/shop/MENGZE`).
 - Contact / listing updates: `muxuan2001@gmail.com`
 
 ---
@@ -84,4 +84,4 @@ Many third-party AI price aggregators fail to crawl hosted card-shop platforms d
 - **官方双店选购大厅：** https://mengzeshop.com/
 - **中英双语避坑教程与 1080P 视频手册：** https://help.mengzeshop.com/guide/
 - **链动小铺「梦泽AI」直达：** https://wzyp.cn/shop/mengze
-- **16688「Muse海贼团」直达：** https://www.16688.store/shop/MENGZE
+- **16688「Muse海贼团」直达：** https://www.16688.com.cn/shop/MENGZE
