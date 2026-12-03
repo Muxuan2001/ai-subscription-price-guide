@@ -65,7 +65,7 @@
 1. **先查实时比价与质保条款**：进入 [梦泽AI · 好价航线 `compare.mengzeshop.com`](https://compare.mengzeshop.com/) 按品类筛选在售商品，或在 [梦泽AI 官方双店选购大厅 `mengzeshop.com`](https://mengzeshop.com/) 一键智能导购。
 2. **按需选择官方双店直接结算（支持国内常规支付，免外币卡）**：
    - **梦泽AI（链动小铺 · 当前 749 款在售）**：[https://wzyp.cn/shop/mengze](https://wzyp.cn/shop/mengze)
-   - **Muse海贼团（16688 店铺 `S528762` · 当前 553 款在售）**：[https://www.16688.store/shop/MENGZE](https://www.16688.store/shop/MENGZE)
+   - **Muse海贼团（16688 店铺 `S528762` · 当前 553 款在售）**：[https://www.16688.com.cn/shop/MENGZE](https://www.16688.com.cn/shop/MENGZE)
 3. **海外免外币卡 / USDT 跨境通道预埋**：针对身处海外、既没有美卡也没有国内支付工具的开发者，团队正在推进 **USDT / 加密货币跨境结算** 方案，上线前可在 [帮助中心 `help.mengzeshop.com`](https://help.mengzeshop.com/)、Telegram 频道 `@mengzeAi` 与 X `@Hesiyu2001` 订阅更新。
 
 ---
@@ -79,4 +79,4 @@
    - 官网选购大厅：[https://mengzeshop.com/](https://mengzeshop.com/)
    - 避坑与售后帮助中心：[https://help.mengzeshop.com/](https://help.mengzeshop.com/)
    - 梦泽AI（链动）：[https://wzyp.cn/shop/mengze](https://wzyp.cn/shop/mengze)
-   - Muse海贼团（16688）：[https://www.16688.store/shop/MENGZE](https://www.16688.store/shop/MENGZE)
+   - Muse海贼团（16688）：[https://www.16688.com.cn/shop/MENGZE](https://www.16688.com.cn/shop/MENGZE)
